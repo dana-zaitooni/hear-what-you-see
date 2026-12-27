@@ -1,0 +1,13 @@
+clip,length_s,model,wer_pct,substitutions,deletions,insertions,reference_words,processing_s,transcription_s,subtitles,avg_chars_per_s,too_fast
+accent.MOV,39.0,base.en,0.0,0,0,0,40,10.2,10.0,7,8.2,0
+accent.MOV,39.0,small.en,0.0,0,0,0,40,21.2,20.9,7,8.1,0
+clean1.MOV,29.3,base.en,0.0,0,0,0,40,3.5,3.2,6,11.0,0
+clean1.MOV,29.3,small.en,0.0,0,0,0,40,10.4,10.2,7,11.4,0
+clean2.MOV,28.2,base.en,0.0,0,0,0,41,3.5,3.2,7,12.3,0
+clean2.MOV,28.2,small.en,0.0,0,0,0,41,10.2,10.0,6,11.7,0
+music.MOV,25.9,base.en,0.0,0,0,0,40,3.5,3.3,6,11.8,0
+music.MOV,25.9,small.en,0.0,0,0,0,40,10.7,10.5,7,13.7,0
+noisy.MOV,26.0,base.en,15.0,4,1,1,40,5.4,5.2,6,11.6,0
+noisy.MOV,26.0,small.en,7.5,2,0,1,40,10.7,10.5,6,12.0,0
+speakers.MOV,25.4,base.en,0.0,0,0,0,52,3.5,3.3,6,17.2,0
+speakers.MOV,25.4,small.en,0.0,0,0,0,52,10.4,10.2,7,16.7,1
